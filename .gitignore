@@ -42,3 +42,13 @@ test_audio.wav
 .DS_Store
 Thumbs.db
 ehthumbs.db
+
+# -------------------------
+
+venv/
+bmoo_env/
+__pycache__/
+*.tflite
+*.onnx
+*.whl
+*.deb

@@ -204,7 +204,7 @@ error_sounds_dir = "sounds/error_sounds"
 # =========================================================================
 
 class BotGUI:
-    BG_WIDTH, BG_HEIGHT = 800, 480 
+    BG_WIDTH, BG_HEIGHT = 480, 320 
     OVERLAY_WIDTH, OVERLAY_HEIGHT = 400, 300 
 
     def __init__(self, master):
