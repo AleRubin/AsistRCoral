@@ -52,3 +52,5 @@ __pycache__/
 *.onnx
 *.whl
 *.deb
+!vault/installers/*.whl
+!vault/installers/*.deb
